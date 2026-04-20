@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MY PROJECT</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+<div class="side-bar-fixed">
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Showcase</span>
+        <img src="https://img.icons8.com/ios-filled/50/4a90e2/layers.png" alt="Layers">
+    </div>
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Demo viewer</span>
+        <img src="https://img.icons8.com/material-outlined/24/737373/glasses.png" alt="Glasses">
+    </div>
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Purchase Jevelin</span>
+        <img src="https://img.icons8.com/material-outlined/24/737373/shopping-bag.png" alt="Shop">
+    </div>
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Questions/Answers</span>
+        <img src="https://img.icons8.com/material-outlined/24/737373/help.png" alt="Help">
+    </div>
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Get Support</span>
+        <img src="https://img.icons8.com/material-outlined/24/737373/lifebuoy.png" alt="Support">
+    </div>
+    <div class="side-item" onclick="toggleLabel(this)">
+        <span class="side-label">Ask a Pre-Sale Question</span>
+        <img src="https://img.icons8.com/ios-filled/50/4a90e2/mail.png" alt="Contact">
+    </div>
+</div>
+
+    <nav class="navbar">
+
+        <div class="container flex">
+
+            <div class="logo">Business<span>.</span></div>
+
+           
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#pricing">Pricing</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+
+    <section id="home" class="hero">
+
+        <div class="container">
+
+            <div class="hero-text" data-aos="fade-up">
+
+                <span class="accent-text">Compliment your ideas with</span>
+
+                <h1>Perfect business <br> template</h1>
+
+                <div class="hero-features flex">
+
+                    <div class="feat"><span>01.</span> <h3>Mobile Ready</h3><p>Phasellus id erat eu.</p></div>
+
+                    <div class="feat"><span>02.</span> <h3>Customizable</h3><p>Phasellus id erat eu.</p></div>
+
+                    <div class="feat"><span>03.</span> <h3>Affordable</h3><p>Phasellus id erat eu.</p></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="about" class="about">
+
+        <div class="container flex">
+
+            <div class="about-img" data-aos="fade-right">
+
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Meeting">
+
+            </div>
+
+            <div class="about-content" data-aos="fade-left">
+
+                <span class="tag">About our main company goal</span>
+
+                <h2>30+ Years of Professional Experience</h2>
+
+                <p>Vivamus fermentum, augue a gravida gravida, odio erat malesuada est, eu condimentum lorem felis sed risus.</p>
+
+                <div class="stats flex">
+
+                    <div><h3>20+</h3><p>Investors</p></div>
+
+                    <div><h3>15k</h3><p>Projects</p></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section id="services" class="services">
+
+    <div class="container">
+
+        <div class="center-text" data-aos="fade-up">
+
+            <span class="tag" style="color: blue; text-transform: none;">To compliment your ideas</span>
+
+            <h2 class="section-title">Services we can provide</h2>
+
+        </div>
+
+       
+
+        <div class="services-grid">
+
+            <div class="service-card" data-aos="fade-up">
+
+                <div class="service-icon">🎨</div> <h3>Marketing strategies</h3>
+
+                <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+
+            </div>
+
+
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="service-icon">📈</div>
+
+                <h3>Consulting and analysis</h3>
+
+                <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+
+            </div>
+
+
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+
+                <div class="service-icon">📊</div>
+
+                <h3>Business planning</h3>
+
+                <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+
+            </div>
+
+
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+
+                <div class="service-icon">🔒</div>
+
+                <h3>30+ years of experience</h3>
+
+                <p>Vivamus fermentum, augue a grav gravida, odio erat malesuada</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <section id="pricing" class="pricing">
+
+        <div class="container">
+
+            <div class="center-text" data-aos="fade-up">
+
+                <span class="tag">To compliment your ideas</span>
+
+                <h2>Check out our most popular choices</h2>
+
+            </div>
+
+            <div class="grid">
+
+                <div class="price-card" data-aos="fade-up">
+
+                    <span class="plan-name">Startup</span>
+
+                    <div class="price"><span>$</span>58</div>
+
+                    <p class="plan-desc">Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet fringilla ligula tortor eget nisi.</p>
+
+                    <ul class="plan-features">
+
+                        <li>Picture library</li>
+
+                        <li>24h support</li>
+
+                        <li>Advanced search</li>
+
+                        <li>Template library</li>
+
+                        <li>400 GB cloud storage</li>
+
+                    </ul>
+
+                    <button class="btn-alt">Choose pricing</button>
+
+                </div>
+
+                <div class="price-card featured" data-aos="fade-up" data-aos-delay="100">
+
+                    <span class="plan-name">Business</span>
+
+                    <div class="price"><span>$</span>120</div>
+
+                    <p class="plan-desc">Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet fringilla ligula tortor eget nisi.</p>
+
+                    <ul class="plan-features">
+
+                        <li>Picture library</li>
+
+                        <li>24h support</li>
+
+                        <li>Advanced search</li>
+
+                        <li>Template library</li>
+
+                        <li>800 GB cloud storage</li>
+
+                    </ul>
+
+                    <button class="btn">Choose pricing</button>
+
+                </div>
+
+                <div class="price-card" data-aos="fade-up" data-aos-delay="200">
+
+                    <span class="plan-name">Premium</span>
+
+                    <div class="price"><span>$</span>190</div>
+
+                    <p class="plan-desc">Curabitur aliquam, felis ut ultricies porta, ante dolor iaculis ante, ante dolor iaculis anteet fringilla ligula tortor eget nisi.</p>
+
+                    <ul class="plan-features">
+
+                        <li>Picture library</li>
+
+                        <li>24h support</li>
+
+                        <li>Advanced search</li>
+
+                        <li>Template library</li>
+
+                        <li>Unlimited cloud storage</li>
+
+                    </ul>
+
+                    <button class="btn-alt">Choose pricing</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<section id="contact" class="contact-new">
+        <div class="contact-overlay">
+            <div class="container center-text" data-aos="fade-up">
+                <span class="tag-white">To compliment your ideas</span>
+                <h2 class="contact-title">Perfect business template <br> that you will love with all heart</h2>
+                <div class="contact-btn-wrapper">
+                    <a href="mailto:brand@company.co" class="btn-contact">
+                        <span class="icon">🎧</span> Contact us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-dark">
+        <div class="container center-text">
+            <div class="logo-white">Business<span>.</span></div>
+            <p>Copyright 2026 Shufflehound. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+function toggleLabel(element) {
+    const allItems = document.querySelectorAll('.side-item');
+    allItems.forEach(item => {
+        if (item !== element) item.classList.remove('active');
+    });
+    element.classList.toggle('active');
+}
+
+        AOS.init({ duration: 1000, once: true });
+
+    </script>
+
+</body>
+
+</html> 
